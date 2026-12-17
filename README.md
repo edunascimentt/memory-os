@@ -1,5 +1,15 @@
 # memory-os
 
+> **memory-os is now part of [claude-accounts](https://github.com/edunascimentt/claude-accounts)**,
+> which installs both. New versions come out there:
+>
+> ```bash
+> brew install edunascimentt/tap/claude-accounts && claude-accounts
+> ```
+>
+> Already using memory-os? The same command upgrades it and leaves your `memory/` untouched.
+> This repo stays online so existing links and clones keep working.
+
 Two-tier persistent memory for [Claude Code](https://claude.com/claude-code), split by
 **who is allowed to read it**.
 
